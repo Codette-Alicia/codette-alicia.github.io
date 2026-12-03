@@ -36,3 +36,16 @@ button {
   padding-left: 30px;
   padding-top: 20px;
 }
+
+.planet-viewer {
+  width: 600px;
+  height: 450px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.planet-viewer iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
