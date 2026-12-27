@@ -36,3 +36,24 @@ button {
   padding-left: 30px;
   padding-top: 20px;
 }
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* stops sideways scrolling */
+}
+
+.planet-cutout {
+  position: fixed;
+  right: -180px;      /* pushes half of it off the right edge */
+  top: 50%;
+  transform: translateY(-50%);
+  width: 420px;
+  height: auto;
+  z-index: 1;
+  pointer-events: none; /* so it never blocks your DISCOVER button */
+}
